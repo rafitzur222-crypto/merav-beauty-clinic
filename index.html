@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merav Clinic - קליניקה לקוסמטיקה מתקדמת</title>
+    <style>
+        /* עיצוב כללי וצבעים */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fdfbf7; /* רקע ניוד בהיר ומרגיע */
+            color: #4a4a4a;
+        }
+
+        /* סרגל עליון */
+        header {
+            background-color: #ffffff;
+            text-align: center;
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            margin: 0;
+            color: #c5a880; /* צבע זהב-חול יוקרתי */
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        /* אזור פתיחה ומזמין */
+        .hero {
+            background-color: #f5ebe6; /* ורוד עתיק עדין */
+            text-align: center;
+            padding: 40px 20px;
+            margin-bottom: 30px;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: 15px auto;
+            line-height: 1.6;
+            font-size: 1.1rem;
+        }
+
+        /* אזור המחירון */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #c5a880;
+            margin-bottom: 25px;
+        }
+
+        .treatment-card {
+            background: #ffffff;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-right: 4px solid #c5a880;
+        }
+
+        .treatment-info h3 {
+            margin: 0 0 5px 0;
+            color: #333;
+        }
+
+        .treatment-info p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        .price {
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: #c5a880;
+            white-space: nowrap;
+        }
+
+        /* כפתורים ופעולות */
+        .cta-container {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #c5a880;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background 0.3s;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #b3956b;
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #20ba5a;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Merav Clinic</h1>
+    </header>
+
+    <div class="hero">
+        <h2>פגישה מקצועית לאבחון מצב העור והתאמת טיפול אישי</h2>
+        <p>במהלך האבחון נבדוק את סוג העור, רמת הלחות, פיגמנטציה, קמטוטים ורגישויות, ונבנה עבורך תוכנית טיפולים מותאמת אישית להשגת תוצאות מיטביות.</p>
+    </div>
+
+    <div class="container">
+        <h2 class="section-title">תפריט טיפולים ומחירון</h2>
+        
+        <!-- טיפול 1 -->
+        <div class="treatment-card">
+            <div class="treatment-info">
+                <h3>אבחון עור וייעוץ ראשוני</h3>
+                <p>אבחון מעמיק, התאמת מוצרים ובניית תוכנית טיפול אישית.</p>
+            </div>
+            <div class="price">₪150</div>
+        </div>
+
+        <!-- טיפול 2 -->
+        <div class="treatment-card">
+            <div class="treatment-info">
+                <h3>טיפול פנים קלאסי ומפנק</h3>
+                <p>ניקוי עמוק, הזנה עשירה ועיסוי מרגיע לעור קורן.</p>
+            </div>
+            <div class="price">₪350</div>
+        </div>
+
+        <!-- טיפול 3 -->
+        <div class="treatment-card">
+            <div class="treatment-info">
+                <h3>טיפול אנטי-אייג'ינג מתקדם</h3>
+                <p>טשטוש קמטוטים, מיצוק העור וחידוש המראה באמצעות מכשור טכנולוגי.</p>
+            </div>
+            <div class="price">₪450</div>
+        </div>
+
+        <!-- כפתורי הנעה לפעולה -->
+        <div class="cta-container">
+            <div class="btn" onclick="openBooking()">לחצי כאן להזמנת תור</div>
+            <a href="https://wa.me/972500000000?text=היי%20מירב,%20אשמח%20לקבוע%20תור" class="btn btn-whatsapp" target="_blank">דברי איתי ב-WhatsApp</a>
+        </div>
+    </div>
+
+    <script>
+        function openBooking() {
+            alert("כאן נחבר בשלב הבא את מערכת הזמנת התורים מבוססת Google Calendar!");
+        }
+    </script>
+
+</body>
+</html>
